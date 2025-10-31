@@ -1,0 +1,16 @@
+@import "tailwindcss"; 
+
+/* Minimal theme additions for the todo UI */
+:root {
+  --brand: #10b981; /* emerald-500 */
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial;
+}
